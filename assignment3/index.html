@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>📋 Student Feedback Form</h1>
+        <p class="subtitle">
+            We value your feedback — please fill in all fields
+        </p>
+
+        <div id="sessionBanner"></div>
+
+        <form id="feedbackForm" novalidate>
+
+            <div class="field" id="nameField">
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your full name"
+                >
+                <div class="error-message" id="nameError">
+                    Student name is required.
+                </div>
+            </div>
+
+            <div class="field" id="emailField">
+                <label for="studentEmail">Email</label>
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="you@example.com"
+                >
+                <div class="error-message" id="emailError">
+                    Please enter a valid email address.
+                </div>
+            </div>
+
+            <div class="field" id="courseField">
+                <label for="course">Course</label>
+
+                <select id="course">
+                    <option value="">-- Select a course --</option>
+                    <option value="B.Tech CSE">B.Tech CSE</option>
+                    <option value="B.Tech CSE (AI/ML)">B.Tech CSE (AI/ML)</option>
+                    <option value="B.Tech ECE">B.Tech ECE</option>
+                    <option value="BCA">BCA</option>
+                    <option value="MBA">MBA</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <div class="error-message" id="courseError">
+                    Please select a course.
+                </div>
+            </div>
+
+            <div class="field" id="feedbackField">
+                <label for="feedbackText">Feedback</label>
+
+                <textarea
+                    id="feedbackText"
+                    placeholder="Share your thoughts..."
+                ></textarea>
+
+                <div class="error-message" id="feedbackError">
+                    Feedback cannot be empty.
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" id="submitBtn">
+                    Submit Feedback
+                </button>
+
+                <button type="button" id="deleteBtn">
+                    Delete Stored Data
+                </button>
+            </div>
+
+            <div class="success-flash" id="successFlash">
+                ✅ Feedback submitted and saved successfully!
+            </div>
+
+        </form>
+    </div>
+
+    <div class="card stored-card">
+        <h2>Stored Feedback</h2>
+
+        <div id="storedDataArea"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
